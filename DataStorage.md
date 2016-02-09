@@ -1,7 +1,8 @@
 # Metadata Extraction
 
-`/**
- * @property {String} url 
+```javascript
+/**
+ * @property {String} ign 
  * @property {String} pass (password)
  * @example
     {
@@ -9,4 +10,4 @@
         pass: "password"
     }
  */
-`
+```
