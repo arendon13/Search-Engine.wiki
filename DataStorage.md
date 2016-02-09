@@ -3,8 +3,8 @@ We will be using MongoDB as our storage engine when extracting metadata from the
 
 ```javascript
 /**
- * @property {String} url
- * @property {String} fileName
+ * @property {String} url- the url of the crawled document 
+ * @property {String} fileName - hashed url + file extension (maybe MD5 hash?)
  * @example
     {
         url: "https://google.com",
